@@ -1,0 +1,34 @@
+default:
+  # Core Parameters
+  expiry_date: "2025-01-30" # MUST be updated by user
+  index_security_id: "13" # NIFTY 50 Index
+
+  # Exchange & Segment Configuration
+  index_exchange_segment: "IDX_I" # For fetching index quote
+  fno_exchange_segment: "NSE_FNO" # For trading F&O instruments
+  websocket_index_segment: 1 # Numeric ID for websocket subscription (1 for IDX)
+
+  # Gap Parameters
+  pe_gap: 25
+  ce_gap: 25
+  pe_reset_gap: 50
+  ce_reset_gap: 50
+
+  # Strike Selection
+  pe_symbol_gap: 200
+  ce_symbol_gap: 200
+
+  # Quantity & Risk
+  pe_quantity: 50
+  ce_quantity: 50
+  min_price_to_sell: 15
+  sell_multiplier_threshold: 3
+
+  # Order Management
+  trans_type: "SELL"
+  order_type: "MARKET"
+  product_type: "NRML"
+
+  # Starting Points (0 means use current market price)
+  pe_start_point: 0
+  ce_start_point: 0
